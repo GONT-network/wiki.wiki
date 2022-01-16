@@ -6,5 +6,5 @@
 - [Ввод новых регистров](https://github.com/GONT-network/wiki/wiki/GVM_EVM_considerations_new_registers)
 
 **Верификация GVM**
-- [Функциональная верификация](https://github.com/GONT-network/wiki/wiki/Functional_GVM_Verification)
-- [Формальная верификация](https://github.com/GONT-network/wiki/wiki/Formal_GVM_Verification)
+- [Функциональная верификация](https://github.com/GONT-network/wiki/wiki/GVM_Functional_Verification)
+- [Формальная верификация](https://github.com/GONT-network/wiki/wiki/GVM_Formal_Verification)
